@@ -3,14 +3,14 @@
 
 # Tuti TUI – teljes javítás és átépítés terve
 
-## Fázisok állapota (2026-12-15)
+## Fázisok állapota (2026-12-26)
 
 | Fázis | Állapot |
 |---|---|
 | 0–5. | kész |
-| 6. | kész: 6a (#293), 6b (#294), 6c (#295), 6d (#297), 6e (#298), 6f (#299), 6h dokumentumlista rendezett lapozása és összesítők (#308), 6i `schema_get` a szűrőhöz (#310); folyamatban: 6g ACL/listener/script/RAG (#300), 6j rendezett export kulcslapokkal (#313; a pontos megoldás szerveroldali kurzor: #312), 6k CLI-konvenciók, admin-kulcs csak loopbackre (#314), 6l adatbázisváltás HTTP-n megerősítéssel, `--server` az adatbázisváltásban (#315); folyamatban: 6m kapcsolódási képernyő, URL/kulcs váltása alkalmazáson belül (PR-ban) |
-| 7. | hátra |
-| 8. | hátra |
+| 6. | kész: 6a (#293), 6b (#294), 6c (#295), 6d (#297), 6e (#298), 6f (#299), 6h (#308), 6i (#310), 6j rendezett export kulcslapokkal (#313; a pontos megoldás szerveroldali kurzor: #312), 6k (#314), 6l (#315), 6m (#316); nyitott: 6g ACL/listener/script/RAG (#300, másik munkamenet viszi) |
+| 7. | kész: 7a (#317), 7b (#319), 7c (#321), 7d (#323), 7e (#326), 7f (#327), 7g (#328), 7h (#329), 7i (#330), 7j (#331), 7k (#332), 7l (#333), 7m (#335), 7n (#336), 7o (#337), 7p (#339) |
+| 8. | PR-ban: README (EN + HU) a billentyűtáblából generált listával (`readme_keys.rs` teszt), `PLAN_ACL_UPDATE.md` törölve (megvalósult), `release.yml` kiadási jegyzetének TUI-használata, `CLAUDE.md` TUI-szakasz |
 
 Közben javítva: auto-embed pontozott mezők (#296 → #301).
 

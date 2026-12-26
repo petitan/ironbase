@@ -7,6 +7,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed — Tuti TUI: documentation (phase 8)
+
+- The READMEs' key reference (`ironbase-tui/README.md`, `ironbase-tui/docs/README_HU.md`) is generated from the
+  key map and the language layer, like the in-app help; a test fails when it drifts
+  (`UPDATE_README=1 cargo test -p tuti-tui readme` rewrites it). Below it, each window's own keys.
+- The Hungarian README follows the English one again (it missed the windows, the CLI options, the
+  configuration and the logging details); the CLI block is the program's `--help` output; both say that
+  every text is translated (the old note said the windows were not yet).
+- `ironbase-tui/PLAN_ACL_UPDATE.md` removed: every item of it is implemented (ACL and listener windows,
+  connection type in the header, API keys over a local connection only).
+- Release notes (`release.yml`): the TUI usage no longer shows the nonexistent `--db` option (the database is
+  the positional argument) and uses `--url`; the build comment no longer says the TUI has its own version
+  (it takes the workspace's).
+- `CLAUDE.md`: TUI section (build, tests, the rules of the typed calls, texts, key map, windows, tests).
+
 ### Added — Tuti TUI: MCP resources, prompts and ping (tuti-tui 0.3.536)
 
 - `a` then `p` (or `m` in the server info) opens the MCP browser: the server's resources and prompts in two tabs
