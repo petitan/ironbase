@@ -81,8 +81,9 @@ mod tests {
             std::fs::write(&path, &expected).unwrap();
             return;
         }
+        // Compared line by line, so a CRLF checkout (Windows) still matches
         assert!(
-            text == expected,
+            text.lines().eq(expected.lines()),
             "{relative}: the key reference differs from the key map; \
              rewrite it with UPDATE_README=1 cargo test -p tuti-tui readme"
         );
